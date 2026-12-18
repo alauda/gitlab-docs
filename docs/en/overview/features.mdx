@@ -17,39 +17,23 @@ weight: 20
 
 ## GitLab Community Edition features
 
-- Protected Container Repositories
+- Service Accounts
 
-  Enhanced security for container images with strict access controls and granular permissions for push, pull, and management operations.
+  Run automated tasks with credentials that are not tied to an individual user. Service accounts can be attached to a top-level group, a subgroup or a single project.
 
-- Pipeline Limits
+- Fine-grained Personal Access Tokens (beta)
 
-  Administrators can now control CI/CD pipeline resource usage by setting limits, a feature previously only available in Enterprise Edition.
+  Restrict each token to specific resources and actions instead of granting broad API access.
 
-- Improved Kubernetes Integration
+- Gitaly on Kubernetes
 
-  Enhanced Kubernetes dashboard with pod search capabilities and visibility into paused Flux reconciliations for better container orchestration.
+  Kubernetes is a fully supported deployment method for Gitaly on self-managed instances.
 
-- Deployment Tracking for Releases
+- Reconfigurable Inputs for Merge Request Pipelines
 
-  View all deployments related to a release directly on the release page, making it easier to track where a release has been deployed.
+  Change CI/CD input values when you run a merge request pipeline manually.
 
-- Role-Based Code Owners
-
-  Use roles (developers, maintainers, owners) to define Code Owners, simplifying approval management as team members change roles.
-
-- Protected Package Registry
-
-  Safeguard important dependencies with protected packages to prevent accidental modifications or deletions.
-
-- Secret Detection with Remediation Steps
-
-  Improved security with specific remediation guidance for each type of detected secret to address vulnerabilities systematically.
-
-- Webhooks for Epics
-
-  Receive real-time updates in external tools whenever changes occur in epics, enhancing workflow automation and collaboration.
-
-For a full set of features available in GitLab v18.5 Community Edition, please refer to the [GitLab v18.5 Documentation](https://archives.docs.gitlab.com/18.5/).
+For the full set of features in GitLab v18.11, please refer to the [GitLab v18.11 Release Notes](https://docs.gitlab.com/releases/18/gitlab-18-11-released/).
 
 ## Enhanced features
 
@@ -64,3 +48,9 @@ For a full set of features available in GitLab v18.5 Community Edition, please r
 - Security Enhancements
 
   Addresses critical system and application vulnerabilities with proactive patching and security hardening. Includes fixes for CVE-identified issues in core components, dependency security updates, and remediation of potential privilege escalation vectors.
+
+---
+
+GitLab is a trademark of GitLab Inc.
+
+Alauda is an independent vendor. This product is not affiliated with, endorsed by, or sponsored by GitLab Inc. All trademarks are the property of their respective owners and are used here for identification purposes only.

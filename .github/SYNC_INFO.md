@@ -1,10 +1,10 @@
 # Documentation Sync Information
 
-- **Last synced**: 2026-07-21 11:30:05 UTC
+- **Last synced**: 2026-12-18 01:25:03 UTC
 - **Source repository**: alaudadevops/gitlab-ce-operator
-- **Source commit**: [26e7364f236d1246a00480a6a190c14834d1e9f3](https://github.com/alaudadevops/gitlab-ce-operator/commit/26e7364f236d1246a00480a6a190c14834d1e9f3)
-- **Triggered by**: edge-katanomi-app2[bot]
-- **Workflow run**: [#108](https://github.com/alaudadevops/gitlab-ce-operator/actions/runs/29826336145)
+- **Source commit**: [636f411c70d14dd5db252fee524955e0e3e2fea9](https://github.com/alaudadevops/gitlab-ce-operator/commit/636f411c70d14dd5db252fee524955e0e3e2fea9)
+- **Triggered by**: kycheng
+- **Workflow run**: [#115](https://github.com/alaudadevops/gitlab-ce-operator/actions/runs/50200897859)
 
 ## Files synced:
 - docs/
