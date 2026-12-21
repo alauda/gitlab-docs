@@ -1,10 +1,10 @@
 # Documentation Sync Information
 
-- **Last synced**: 2026-12-18 01:25:03 UTC
+- **Last synced**: 2026-12-21 02:09:55 UTC
 - **Source repository**: alaudadevops/gitlab-ce-operator
-- **Source commit**: [636f411c70d14dd5db252fee524955e0e3e2fea9](https://github.com/alaudadevops/gitlab-ce-operator/commit/636f411c70d14dd5db252fee524955e0e3e2fea9)
+- **Source commit**: [defce18f22c4bf0316608af1490645988edf34de](https://github.com/alaudadevops/gitlab-ce-operator/commit/defce18f22c4bf0316608af1490645988edf34de)
 - **Triggered by**: kycheng
-- **Workflow run**: [#115](https://github.com/alaudadevops/gitlab-ce-operator/actions/runs/50200897859)
+- **Workflow run**: [#116](https://github.com/alaudadevops/gitlab-ce-operator/actions/runs/50712292679)
 
 ## Files synced:
 - docs/
